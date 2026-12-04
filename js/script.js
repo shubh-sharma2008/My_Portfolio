@@ -894,19 +894,18 @@ if (contactForm) {
             try {
 
                 const response = await fetch(
-                    "https://api.web3forms.com/submit",
+                    "https://formspree.io/f/mkjbweqo",
                     {
                         method: "POST",
 
                         headers: {
                             "Content-Type":
+                                "application/json",
+                            "Accept":
                                 "application/json"
                         },
 
                         body: JSON.stringify({
-                            access_key: "YOUR_ACCESS_KEY_HERE",
-                            subject: "New message from your portfolio",
-                            from_name: "Portfolio Contact Form",
                             name: name,
                             email: email,
                             message: message
@@ -919,12 +918,12 @@ if (contactForm) {
                     await response.json();
 
 
-                if (
-                    !response.ok ||
-                    !data.success
-                ) {
+                if (!response.ok) {
                     throw new Error(
-                        data.message ||
+                        (data.errors &&
+                         data.errors[0] &&
+                         data.errors[0].message) ||
+                        data.error ||
                         "Message transmission failed"
                     );
                 }
