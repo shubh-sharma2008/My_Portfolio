@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubh Sharma | Stark Interface</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- STARK SYSTEM STARTUP -->
+    <div id="stark-intro">
+        <div class="intro-content">
+
+            <p class="intro-label">STARK INDUSTRIES // AUTHORIZED ACCESS</p>
+
+            <h1 class="intro-title">SYSTEM INITIALIZATION</h1>
+
+            <button
+                type="button"
+                id="reactor-activate"
+                aria-label="Activate arc reactor and enter portfolio"
+            >
+                <img
+                    src="images/Loading_image.png"
+                    alt="Arc Reactor"
+                    class="intro-reactor-image"
+                >
+            </button>
+
+            <p class="intro-status">ARC REACTOR STANDBY</p>
+            <p class="intro-instruction">CLICK REACTOR TO INITIALIZE</p>
+
+        </div>
+    </div>
+    <!-- END STARK SYSTEM STARTUP -->
+
+
+    <div class="hud-background">
+        <div class="hud-circle"></div>
+        <div class="hud-line-1"></div>
+        <div class="hud-line-2"></div>
+    </div>
+
+
+    <header id="main-header">
+
+        <div class="nav-system">
+
+            <!-- Logo -->
+            <a href="#hero" class="nav-logo" aria-label="Go to home">
+
+                <span class="nav-logo-main">
+                    SHUBH
+                </span>
+
+                <span class="nav-logo-dot">
+                    .
+                </span>
+
+                <span class="nav-logo-sub">
+                    SYSTEM
+                </span>
+
+            </a>
+
+
+            <!-- Desktop / Mobile Navigation -->
+            <nav id="main-nav" aria-label="Primary navigation">
+
+                <a href="#about" class="nav-link">
+                    <span class="nav-index">01</span>
+                    <span class="nav-text">ABOUT</span>
+                    <span class="nav-line"></span>
+                </a>
+
+                <a href="#skills" class="nav-link">
+                    <span class="nav-index">02</span>
+                    <span class="nav-text">SKILLS</span>
+                    <span class="nav-line"></span>
+                </a>
+
+                <a href="#projects" class="nav-link">
+                    <span class="nav-index">03</span>
+                    <span class="nav-text">PROJECTS</span>
+                    <span class="nav-line"></span>
+                </a>
+
+                <a href="#contact" class="nav-link">
+                    <span class="nav-index">04</span>
+                    <span class="nav-text">CONTACT</span>
+                    <span class="nav-line"></span>
+                </a>
+
+            </nav>
+
+
+            <!-- System Status -->
+            <div class="nav-status">
+
+                <span class="status-dot"></span>
+
+                <span>
+                    SYSTEM ONLINE
+                </span>
+
+            </div>
+
+
+            <!-- Mobile Menu Button -->
+            <button
+                type="button"
+                class="nav-menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-nav"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+
+        <div class="nav-scan-line"></div>
+
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <p class="hero-greeting">SYSTEM ONLINE</p>
+                <h1>Hey, I'm Shubh Sharma</h1>
+                <h2>B.Tech CSE (AI & ML) Student | Aspiring SDE / AI & ML Engineer</h2>
+
+                <p>
+                    I'm a first-year Computer Science student at Lovely Professional University,
+                    passionate about building practical software, AI-powered applications,
+                    and intelligent systems. I'm currently exploring backend development,
+                    AI/ML, web technologies and full-stack development while turning
+                    what I learn into real projects.
+                </p>
+                <a href="https://github.com/shubh-sharma2008" target="_blank" rel="noopener noreferrer"> GitHub </a>
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    ALL SYSTEMS NOMINAL
+                </div>
+
+            </div>
+
+            <div class="ironman-container">
+                <img src="images/ironman.jpeg" alt="Iron Man suit" class="ironman">
+                <img src="images/shubh_face.png" alt="Shubh" class="face">
+
+                <div class="hud-reticle"></div>
+
+                <div class="hud-label hud-label-top">
+                    TARGET // IRON MAN
+                </div>
+
+                <div class="hud-label hud-label-bottom">
+                    SYSTEM // ACTIVE
+                </div>
+
+                <div class="scan-line"></div>
+            </div>
+
+        </section>
+
+            <svg style="display:none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <symbol id="icon-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="3.4"></circle>
+                    <path d="M5 20 6 15h12l1 5"></path>
+                </symbol>
+                <symbol id="icon-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 4 2 9l10 5 10-5-10-5Z"></path>
+                    <path d="M6 11v5l6 2 6-2v-5"></path>
+                    <path d="M21 9v6"></path>
+                </symbol>
+                <symbol id="icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="16" rx="1"></rect>
+                    <path d="M3 10h18M8 3v4M16 3v4"></path>
+                </symbol>
+                <symbol id="icon-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="10" r="5.5"></circle>
+                    <path d="M9 18h6M10.5 21h3"></path>
+                </symbol>
+                <symbol id="icon-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="1"></rect>
+                    <path d="M12 4v16M7 8h3M7 12h3M14 8h3M14 12h3"></path>
+                </symbol>
+                <symbol id="icon-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m9 8-4 4 4 4M15 8l4 4-4 4"></path>
+                </symbol>
+                <symbol id="icon-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="1"></rect>
+                    <path d="M3 9.5h18"></path>
+                    <path d="M6 7.2h.01"></path>
+                </symbol>
+                <symbol id="icon-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"></path>
+                </symbol>
+                <symbol id="icon-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="4.5"></rect>
+                    <rect x="4" y="9.8" width="16" height="4.5"></rect>
+                    <rect x="4" y="15.5" width="16" height="4.5"></rect>
+                </symbol>
+                <symbol id="icon-braces" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 3H7.6L7 4v4.2L5 11l2 2.8V18l.6 1H9"></path>
+                    <path d="M15 3h1.4l.6 1v4.2l2 2.8-2 2.8V18l-.6 1H15"></path>
+                </symbol>
+                <symbol id="icon-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="7" y="7" width="10" height="10" rx="1"></rect>
+                    <path d="M12 2v3M12 19v3M2 12h3M19 12h3M7 3v2M17 3v2M7 19v2M17 19v2M3 7h2M3 15h2M19 7h2M19 15h2"></path>
+                </symbol>
+            </svg>
+            <!-- About  -->
+            <section id="about">
+
+                <div class="about-top">
+                    <p class="section-code">// PROFILE</p>
+                    <div class="status-chip"><span class="pulse-dot"></span>SYSTEM ONLINE</div>
+                </div>
+
+                <div class="profile-panel panel">
+                    <div class="profile-item">
+                        <span class="profile-icon"><svg class="icon"><use href="#icon-user" xlink:href="#icon-user"></use></svg></span>
+                        <div>
+                            <h3>Name</h3>
+                            <p>Shubh Sharma</p>
+                        </div>
+                    </div>
+
+                    <div class="profile-item">
+                        <span class="profile-icon"><svg class="icon"><use href="#icon-cap" xlink:href="#icon-cap"></use></svg></span>
+                        <div>
+                            <h3>Course</h3>
+                            <p>BTech CSE (AI &amp; ML)</p>
+                        </div>
+                    </div>
+
+                    <div class="profile-item">
+                        <span class="profile-icon"><svg class="icon"><use href="#icon-calendar" xlink:href="#icon-calendar"></use></svg></span>
+                        <div>
+                            <h3>Duration</h3>
+                            <p>2026 - 2030</p>
+                        </div>
+                    </div>
+
+                    <div class="reactor" aria-hidden="true">
+                        <svg viewBox="0 0 120 120" class="reactor-rings">
+                            <circle cx="60" cy="60" r="54" class="ring ring-outer"></circle>
+                            <circle cx="60" cy="60" r="40" class="ring ring-mid"></circle>
+                            <circle cx="60" cy="60" r="26" class="ring ring-inner"></circle>
+                            <circle cx="60" cy="60" r="7" class="ring-core"></circle>
+                        </svg>
+                        <span class="reactor-label">J.A.R.V.I.S<br>v1.0</span>
+                    </div>
+                </div>
+
+                <div class="about-panel panel">
+                    <div class="about-main">
+                        <img class="about-emblem" src="images/ironman-helmet-glow.png" alt="" aria-hidden="true" onerror="this.style.display='none'">
+
+                        <h3>About Me</h3>
+                        <p>
+                            I'm a B.Tech CSE (AI &amp; ML) student at Lovely Professional University who enjoys turning ideas into
+                            working projects. I'm focused on becoming an SDE / AI &amp; ML Engineer by
+                            building strong foundations in programming, web development,
+                            backend systems, and machine learning.
+                        </p>
+                    </div>
+
+                    <div class="about-side">
+                        <div class="info-card">
+                            <span class="info-icon"><svg class="icon"><use href="#icon-spark" xlink:href="#icon-spark"></use></svg></span>
+                            <p>
+                                <strong>Interests:</strong>
+                                AI-powered applications, Full-stack development, Responsible AI &amp; building practical projects.
+                            </p>
+                        </div>
+                        <div class="info-card">
+                            <span class="info-icon"><svg class="icon"><use href="#icon-book" xlink:href="#icon-book"></use></svg></span>
+                            <p>
+                                <strong>Currently Learning:</strong>
+                                Python, HTML/CSS/JS, Flask &amp; SQLite while targeting FastAPI, PostgreSQL, DSA and core AI/ML.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Skills -->
+            <section id="skills" aria-labelledby="skills-heading">
+
+                <!-- Header -->
+                <div class="skills-header">
+                    <p class="section-code">STARK // TACTICAL CAPABILITIES MATRIX</p>
+                    <h2 id="skills-heading">SKILLS<span class="stark-red-dot">.</span></h2>
+                    <p class="skills-subtitle">
+                        Technologies I use to build applications, develop systems, and explore intelligent software.
+                    </p>
+                </div>
+
+                <!-- Category Filters Navigation -->
+                <nav class="skills-filter-nav" aria-label="Skill category filters">
+                    <button type="button" class="skills-filter-btn active" data-filter="all" aria-pressed="true">
+                        <span class="filter-dot"></span>// ALL NODES
+                    </button>
+                    <button type="button" class="skills-filter-btn" data-filter="languages" aria-pressed="false">
+                        <span class="filter-dot"></span>LANGUAGES
+                    </button>
+                    <button type="button" class="skills-filter-btn" data-filter="frontend" aria-pressed="false">
+                        <span class="filter-dot"></span>FRONTEND
+                    </button>
+                    <button type="button" class="skills-filter-btn" data-filter="backend" aria-pressed="false">
+                        <span class="filter-dot"></span>BACKEND
+                    </button>
+                    <button type="button" class="skills-filter-btn" data-filter="databases" aria-pressed="false">
+                        <span class="filter-dot"></span>DATABASES
+                    </button>
+                    <button type="button" class="skills-filter-btn" data-filter="ai" aria-pressed="false">
+                        <span class="filter-dot"></span>AI &amp; APIS
+                    </button>
+                    <button type="button" class="skills-filter-btn" data-filter="tools" aria-pressed="false">
+                        <span class="filter-dot"></span>TOOLS &amp; PLATFORMS
+                    </button>
+                </nav>
+
+                <!-- Interactive Main Layout: Central Arc Reactor + 6 Skill Cards -->
+                <div class="skills-main-layout">
+
+                    <!-- Central Arc Reactor Telemetry Console -->
+                    <aside class="skills-reactor-console" data-active-theme="all" aria-label="Arc Reactor Tactical Telemetry">
+                        
+                        <!-- Console Header -->
+                        <div class="reactor-console-header">
+                            <span class="console-tag">CORE // ARC REACTOR MK-VI</span>
+                            <span class="console-status"><span class="status-dot pulse"></span>ONLINE</span>
+                        </div>
+
+                        <!-- Arc Reactor SVG Visualization -->
+                        <div class="reactor-visual-wrapper" id="reactor-core-trigger" role="button" tabindex="0" aria-label="Pulse Arc Reactor Core">
+                            <div class="reactor-hologram-glow"></div>
+
+                            <svg class="reactor-svg" viewBox="0 0 300 300" aria-hidden="true">
+                                <!-- Outer Segmented Dial Ring -->
+                                <circle cx="150" cy="150" r="140" class="reactor-ring-outer-frame" />
+                                <circle cx="150" cy="150" r="132" class="reactor-ring-outer-dash spin-slow" />
+                                
+                                <!-- Mid Counter-Rotating Tachymeter Ring -->
+                                <circle cx="150" cy="150" r="108" class="reactor-ring-mid-frame" />
+                                <circle cx="150" cy="150" r="102" class="reactor-ring-mid-dash spin-reverse" />
+
+                                <!-- Energy Coils (8 Radiating Blocks) -->
+                                <g class="reactor-coils spin-slow">
+                                    <rect x="146" y="24" width="8" height="20" rx="1" />
+                                    <rect x="146" y="256" width="8" height="20" rx="1" />
+                                    <rect x="24" y="146" width="20" height="8" rx="1" />
+                                    <rect x="256" y="146" width="20" height="8" rx="1" />
+                                    <rect x="62" y="62" width="16" height="8" rx="1" transform="rotate(45 70 66)" />
+                                    <rect x="222" y="222" width="16" height="8" rx="1" transform="rotate(45 230 226)" />
+                                    <rect x="62" y="222" width="16" height="8" rx="1" transform="rotate(-45 70 226)" />
+                                    <rect x="222" y="62" width="16" height="8" rx="1" transform="rotate(-45 230 66)" />
+                                </g>
+
+                                <!-- Inner Arc Concentric Rings -->
+                                <circle cx="150" cy="150" r="74" class="reactor-ring-inner-base" />
+                                <circle cx="150" cy="150" r="74" class="reactor-ring-inner-dash spin-fast-ccw" />
+                                
+                                <!-- Central Palladium Core -->
+                                <circle cx="150" cy="150" r="48" class="reactor-core pulse-reactor" />
+                                
+                                <!-- Core Geometric Triangle & Micro Center Eye -->
+                                <polygon points="150,118 178,168 122,168" class="reactor-core-triangle spin-slow" />
+                                <circle cx="150" cy="150" r="14" class="reactor-core-eye" />
+                            </svg>
+
+                            <!-- Floating Badge -->
+                            <div class="reactor-badge" id="reactor-state-badge">STARK ARC ENERGY</div>
+                        </div>
+
+                        <!-- Real-Time HUD Telemetry Readout -->
+                        <div class="reactor-telemetry-panel">
+                            <div class="telemetry-row">
+                                <span class="telemetry-label">ACTIVE MODULE:</span>
+                                <span class="telemetry-value highlight" id="active-skill-label">FULL CAPABILITIES MATRIX</span>
+                            </div>
+                            <div class="telemetry-row">
+                                <span class="telemetry-label">SUBSYSTEM:</span>
+                                <span class="telemetry-value" id="active-subsystem-label">SYS.ALL // ALL CAPABILITIES</span>
+                            </div>
+                            <div class="telemetry-row">
+                                <span class="telemetry-label">TECHNOLOGIES:</span>
+                                <span class="telemetry-value tech-list" id="active-tech-label">PYTHON / FASTAPI / REACT / SQL / GEMINI API</span>
+                            </div>
+                            <div class="telemetry-row">
+                                <span class="telemetry-label">STATUS:</span>
+                                <span class="telemetry-value status-indicator" id="active-status-label">
+                                    <span class="status-dot projects"></span>USED IN PROJECTS
+                                </span>
+                            </div>
+
+                            <!-- Animated EQ Equalizer Bars -->
+                            <div class="reactor-waveform" aria-hidden="true">
+                                <div class="freq-bar" style="--bar-h: 30%;"></div>
+                                <div class="freq-bar" style="--bar-h: 70%;"></div>
+                                <div class="freq-bar" style="--bar-h: 45%;"></div>
+                                <div class="freq-bar" style="--bar-h: 90%;"></div>
+                                <div class="freq-bar" style="--bar-h: 60%;"></div>
+                                <div class="freq-bar" style="--bar-h: 100%;"></div>
+                                <div class="freq-bar" style="--bar-h: 50%;"></div>
+                                <div class="freq-bar" style="--bar-h: 80%;"></div>
+                                <div class="freq-bar" style="--bar-h: 65%;"></div>
+                                <div class="freq-bar" style="--bar-h: 85%;"></div>
+                                <div class="freq-bar" style="--bar-h: 40%;"></div>
+                                <div class="freq-bar" style="--bar-h: 55%;"></div>
+                            </div>
+                        </div>
+
+                        <!-- Core Pulse Button -->
+                        <button type="button" class="reactor-pulse-btn" id="pulse-core-btn">
+                            <span class="btn-dot"></span>
+                            <span>PULSE ARC CORE // OVERCHARGE</span>
+                        </button>
+                    </aside>
+
+                    <!-- Six Skill Category Cards Grid -->
+                    <div class="skills-cards-grid" id="skills-cards-grid">
+
+                        <!-- CARD 1: PROGRAMMING LANGUAGES -->
+                        <article class="skill-category-card" 
+                            data-category="languages" 
+                            data-sys="SYS.01 // RUNTIME"
+                            data-title="PROGRAMMING LANGUAGES"
+                            data-tech="PYTHON / JAVASCRIPT / SQL"
+                            data-status="USED IN PROJECTS"
+                            data-theme="languages"
+                            tabindex="0">
+                            
+                            <div class="corner-bracket top-left"></div>
+                            <div class="corner-bracket bottom-right"></div>
+
+                            <div class="card-meta">
+                                <span class="card-sys-id"><span class="tag-red">SYS.01</span> // RUNTIME</span>
+                                <span class="card-status status-projects"><span class="status-dot"></span>USED IN PROJECTS</span>
+                            </div>
+
+                            <div class="card-header-main">
+                                <div class="card-icon-frame">
+                                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="16 18 22 12 16 6"></polyline>
+                                        <polyline points="8 6 2 12 8 18"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="card-title-group">
+                                    <h3 class="card-title">PROGRAMMING LANGUAGES</h3>
+                                    <p class="card-sub">Programming, scripting and application development.</p>
+                                </div>
+                            </div>
+
+                            <div class="card-status-bar">
+                                <span class="status-bar-label">APPLICATION DOMAIN</span>
+                                <span class="status-bar-val">CORE LOGIC &amp; ALGORITHMS</span>
+                            </div>
+
+                            <div class="card-tech-chips">
+                                <span class="tech-chip"><span class="chip-name">Python</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">JavaScript</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">SQL</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                            </div>
+                        </article>
+
+                        <!-- CARD 2: FRONTEND DEVELOPMENT -->
+                        <article class="skill-category-card" 
+                            data-category="frontend" 
+                            data-sys="SYS.02 // VIEWPORT"
+                            data-title="FRONTEND DEVELOPMENT"
+                            data-tech="HTML5 / CSS3 / JAVASCRIPT / REACT / VITE / TYPESCRIPT"
+                            data-status="USED IN PROJECTS"
+                            data-theme="frontend"
+                            tabindex="0">
+
+                            <div class="corner-bracket top-left"></div>
+                            <div class="corner-bracket bottom-right"></div>
+
+                            <div class="card-meta">
+                                <span class="card-sys-id"><span class="tag-red">SYS.02</span> // VIEWPORT</span>
+                                <span class="card-status status-projects"><span class="status-dot"></span>USED IN PROJECTS</span>
+                            </div>
+
+                            <div class="card-header-main">
+                                <div class="card-icon-frame">
+                                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                                    </svg>
+                                </div>
+                                <div class="card-title-group">
+                                    <h3 class="card-title">FRONTEND DEVELOPMENT</h3>
+                                    <p class="card-sub">Building responsive and interactive user interfaces.</p>
+                                </div>
+                            </div>
+
+                            <div class="card-status-bar">
+                                <span class="status-bar-label">APPLICATION DOMAIN</span>
+                                <span class="status-bar-val">RESPONSIVE WEB &amp; SPA UI</span>
+                            </div>
+
+                            <div class="card-tech-chips">
+                                <span class="tech-chip"><span class="chip-name">HTML5</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">CSS3</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">JavaScript</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">React</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">Vite</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">TypeScript</span><span class="chip-dot learning" title="Currently Learning"></span></span>
+                            </div>
+                        </article>
+
+                        <!-- CARD 3: BACKEND DEVELOPMENT -->
+                        <article class="skill-category-card" 
+                            data-category="backend" 
+                            data-sys="SYS.03 // SERVICES"
+                            data-title="BACKEND DEVELOPMENT"
+                            data-tech="PYTHON / FASTAPI / REST APIS / JWT AUTH / UVICORN"
+                            data-status="USED IN PROJECTS"
+                            data-theme="backend"
+                            tabindex="0">
+
+                            <div class="corner-bracket top-left"></div>
+                            <div class="corner-bracket bottom-right"></div>
+
+                            <div class="card-meta">
+                                <span class="card-sys-id"><span class="tag-red">SYS.03</span> // SERVICES</span>
+                                <span class="card-status status-projects"><span class="status-dot"></span>USED IN PROJECTS</span>
+                            </div>
+
+                            <div class="card-header-main">
+                                <div class="card-icon-frame">
+                                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                                    </svg>
+                                </div>
+                                <div class="card-title-group">
+                                    <h3 class="card-title">BACKEND DEVELOPMENT</h3>
+                                    <p class="card-sub">Developing backend services and REST APIs.</p>
+                                </div>
+                            </div>
+
+                            <div class="card-status-bar">
+                                <span class="status-bar-label">APPLICATION DOMAIN</span>
+                                <span class="status-bar-val">REST APIS &amp; ASYNC SERVICES</span>
+                            </div>
+
+                            <div class="card-tech-chips">
+                                <span class="tech-chip"><span class="chip-name">Python</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">FastAPI</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">REST APIs</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">JWT Auth</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">Uvicorn</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                            </div>
+                        </article>
+
+                        <!-- CARD 4: DATABASES -->
+                        <article class="skill-category-card" 
+                            data-category="databases" 
+                            data-sys="SYS.04 // PERSISTENCE"
+                            data-title="DATABASES &amp; ORM"
+                            data-tech="POSTGRESQL / SQLITE / SQLALCHEMY / SQL / NEON DB"
+                            data-status="USED IN PROJECTS"
+                            data-theme="databases"
+                            tabindex="0">
+
+                            <div class="corner-bracket top-left"></div>
+                            <div class="corner-bracket bottom-right"></div>
+
+                            <div class="card-meta">
+                                <span class="card-sys-id"><span class="tag-red">SYS.04</span> // PERSISTENCE</span>
+                                <span class="card-status status-projects"><span class="status-dot"></span>USED IN PROJECTS</span>
+                            </div>
+
+                            <div class="card-header-main">
+                                <div class="card-icon-frame">
+                                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                        <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                                    </svg>
+                                </div>
+                                <div class="card-title-group">
+                                    <h3 class="card-title">DATABASES &amp; ORM</h3>
+                                    <p class="card-sub">Managing application data and database operations.</p>
+                                </div>
+                            </div>
+
+                            <div class="card-status-bar">
+                                <span class="status-bar-label">APPLICATION DOMAIN</span>
+                                <span class="status-bar-val">RELATIONAL STORAGE &amp; QUERIES</span>
+                            </div>
+
+                            <div class="card-tech-chips">
+                                <span class="tech-chip"><span class="chip-name">PostgreSQL</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">SQLite</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">SQLAlchemy</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">SQL</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">Neon</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                            </div>
+                        </article>
+
+                        <!-- CARD 5: AI & API INTEGRATION -->
+                        <article class="skill-category-card" 
+                            data-category="ai" 
+                            data-sys="SYS.05 // INTELLIGENCE"
+                            data-title="AI &amp; API INTEGRATION"
+                            data-tech="GEMINI API / AI API INTEGRATION / PROMPT ENGINEERING"
+                            data-status="EXPLORING"
+                            data-theme="ai"
+                            tabindex="0">
+
+                            <div class="corner-bracket top-left"></div>
+                            <div class="corner-bracket bottom-right"></div>
+
+                            <div class="card-meta">
+                                <span class="card-sys-id"><span class="tag-red">SYS.05</span> // INTELLIGENCE</span>
+                                <span class="card-status status-exploring"><span class="status-dot"></span>EXPLORING</span>
+                            </div>
+
+                            <div class="card-header-main">
+                                <div class="card-icon-frame">
+                                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"></path>
+                                        <circle cx="12" cy="12" r="3"></circle>
+                                        <path d="M12 7v2m0 6v2m-5-5h2m6 0h2"></path>
+                                    </svg>
+                                </div>
+                                <div class="card-title-group">
+                                    <h3 class="card-title">AI &amp; API INTEGRATION</h3>
+                                    <p class="card-sub">Connecting applications with AI-powered services.</p>
+                                </div>
+                            </div>
+
+                            <div class="card-status-bar">
+                                <span class="status-bar-label">APPLICATION DOMAIN</span>
+                                <span class="status-bar-val">LLM APIS &amp; INTELLIGENT AGENTS</span>
+                            </div>
+
+                            <div class="card-tech-chips">
+                                <span class="tech-chip"><span class="chip-name">Gemini API</span><span class="chip-dot exploring" title="Exploring"></span></span>
+                                <span class="tech-chip"><span class="chip-name">AI API Integration</span><span class="chip-dot exploring" title="Exploring"></span></span>
+                                <span class="tech-chip"><span class="chip-name">Prompt Engineering</span><span class="chip-dot exploring" title="Exploring"></span></span>
+                            </div>
+                        </article>
+
+                        <!-- CARD 6: TOOLS & PLATFORMS -->
+                        <article class="skill-category-card" 
+                            data-category="tools" 
+                            data-sys="SYS.06 // WORKFLOW"
+                            data-title="TOOLS &amp; PLATFORMS"
+                            data-tech="GIT / GITHUB / VS CODE / VERCEL / RENDER"
+                            data-status="USED IN PROJECTS"
+                            data-theme="tools"
+                            tabindex="0">
+
+                            <div class="corner-bracket top-left"></div>
+                            <div class="corner-bracket bottom-right"></div>
+
+                            <div class="card-meta">
+                                <span class="card-sys-id"><span class="tag-red">SYS.06</span> // WORKFLOW</span>
+                                <span class="card-status status-projects"><span class="status-dot"></span>USED IN PROJECTS</span>
+                            </div>
+
+                            <div class="card-header-main">
+                                <div class="card-icon-frame">
+                                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="18" cy="18" r="3"></circle>
+                                        <circle cx="6" cy="6" r="3"></circle>
+                                        <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                                        <line x1="6" y1="9" x2="6" y2="21"></line>
+                                    </svg>
+                                </div>
+                                <div class="card-title-group">
+                                    <h3 class="card-title">TOOLS &amp; PLATFORMS</h3>
+                                    <p class="card-sub">Tools used throughout the development workflow.</p>
+                                </div>
+                            </div>
+
+                            <div class="card-status-bar">
+                                <span class="status-bar-label">APPLICATION DOMAIN</span>
+                                <span class="status-bar-val">VERSIONING, HOSTING &amp; BUILD TOOLS</span>
+                            </div>
+
+                            <div class="card-tech-chips">
+                                <span class="tech-chip"><span class="chip-name">Git</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">GitHub</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">VS Code</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">Vercel</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                                <span class="tech-chip"><span class="chip-name">Render</span><span class="chip-dot projects" title="Used in Projects"></span></span>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+            </section>
+
+            <section id="projects">
+
+    <img class="projects-watermark" src="images/avenger-logo.png" alt="">
+
+    <div class="projects-header">
+        <p class="section-code">STARK // ARMOR ARCHIVE</p>
+        <h2>PROJECT SYSTEMS</h2>
+        <p class="projects-subtitle">
+            Experimental systems developed through continuous iteration.
+        </p>
+    </div>
+    <div class="project-pin-wrapper">
+        <div class="project-viewport" id="project-viewport">
+
+            <div class="project-track">
+                <!-- Mark-1 -->
+                <article class="project-card active">
+                    <div class="project-scan"></div>
+                    <div class="project-card-header">
+                        <span>MARK // 01</span>
+                        <span class="project-status">
+                            <span class="project-dot"></span>
+                            ONLINE
+                        </span>
+                    </div>
+                    <div class="project-visual">
+                        <img src="images/nanotech-suit.png" alt="Nanotech Armor">
+                    </div>
+                    <div class="project-reactor">
+                        <img src="images/arc-reactor.png" alt="">
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">
+                            SMART EDUCATION // SIH
+                        </p>
+                        <h3>LearnSphere AI</h3>
+                        <p class="project-description">
+                            AI-powered learning platform (Smart India Hackathon SIH 26207): AI-assisted help, quizzes, progress tracking, instant feedback and weak-area identification. Deployed live on Render.
+                        </p>
+                        <div class="project-tech">
+                            <span>PYTHON</span>
+                            <span>FLASK</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JAVASCRIPT</span>
+                            <span>SQLITE</span>
+                            <span>AI APIs</span>
+                        </div>
+                        <a href="https://github.com/shubh-sharma2008" target="_blank" rel="noopener noreferrer">ACCESS SYSTEM</a>
+                    </div>
+                    <div class="project-index">
+                        01 / 04
+                    </div>
+                </article>
+
+                <!-- Mark-2 -->
+                <article class="project-card active">
+                    <div class="project-scan"></div>
+                    <div class="project-card-header">
+                        <span>MARK // 02</span>
+                        <span class="project-status">
+                            <span class="project-dot"></span>
+                            ONLINE
+                        </span>
+                    </div>
+                    <div class="project-visual">
+                        <img src="images/mark2.png" alt="Nanotech Armor">
+                    </div>
+                    <div class="project-reactor">
+                        <img src="images/arc-reactor.png" alt="">
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">
+                            EVENT // OPERATIONS
+                        </p>
+                        <h3>Hackathon Management Platform</h3>
+                        <p class="project-description">
+                            Multi-section web platform to run a university coding hackathon: organizer announcements, problem statements, participant registration, team creation, project submission portal, 100-point judging rubric and live leaderboard.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>FLEXBOX</span>
+                            <span>CSS GRID</span>
+                            <span>RESPONSIVE</span>
+                        </div>
+                        <a href="https://github.com/shubh-sharma2008" target="_blank" rel="noopener noreferrer">ACCESS SYSTEM</a>
+                    </div>
+                    <div class="project-index">
+                        02 / 04
+                    </div>
+                </article>
+
+                <!-- MARK 03 -->
+                <article class="project-card">
+                    <div class="project-scan"></div>
+                    <div class="project-card-header">
+                        <span>MARK // 03</span>
+                        <span class="project-status">
+                            <span class="project-dot"></span>
+                            ONLINE
+                        </span>
+                    </div>
+                    <div class="project-visual">
+                        <img src="images/mark3.png" alt="Iron Man Armor System">
+                    </div>
+                    <div class="project-reactor">
+                        <img src="images/arc-reactor.png" alt="">
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">
+                            ENVIRONMENT // EDUCATION
+                        </p>
+                        <h3>Third Pole Watch</h3>
+                        <p class="project-description">
+                            Educational website on digital monitoring of glacier melting in the Himalayas, built as a front-end web project to raise awareness about climate impact in the Third Pole region.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JAVASCRIPT</span>
+                        </div>
+                        <a href="https://github.com/shubh-sharma2008" target="_blank" rel="noopener noreferrer">ACCESS SYSTEM</a>
+                    </div>
+                    <div class="project-index">
+                        03 / 04
+                    </div>
+                </article>
+
+                <!-- MARK 04 -->
+                <article class="project-card">
+                    <div class="project-scan"></div>
+                    <div class="project-card-header">
+                        <span>MARK // 04</span>
+                        <span class="project-status">
+                            <span class="project-dot"></span>
+                            TARGET
+                        </span>
+                    </div>
+                    <div class="project-visual">
+                        <img src="images/hulkbuster.png" alt="Hulkbuster Armor">
+                    </div>
+                    <div class="project-reactor">
+                        <img src="images/arc-reactor.png" alt="">
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">
+                            AI // PRODUCTIVITY
+                        </p>
+                        <h3>RAG Study Assistant</h3>
+                        <p class="project-description">
+                            LLM app that answers questions from a student's own notes and PDFs, with citations; planned public demo deployment. Target system for 2027.
+                        </p>
+                        <div class="project-tech">
+                            <span>PYTHON</span>
+                            <span>LLM</span>
+                            <span>RAG</span>
+                            <span>VECTOR DB</span>
+                        </div>
+                        <a href="https://github.com/shubh-sharma2008" target="_blank" rel="noopener noreferrer">ACCESS SYSTEM</a>
+                    </div>
+                    <div class="project-index">
+                        04 / 04
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Stark HUD Horizontal Scrollbar -->
+    <div class="project-scrollbar-container" role="region" aria-label="Projects navigation">
+        <div class="project-scrollbar-track" id="project-scrollbar-track" role="scrollbar" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-controls="project-viewport" tabindex="0" aria-label="Drag or use arrow keys to explore projects">
+            <div class="project-scrollbar-thumb" id="project-scrollbar-thumb"></div>
+        </div>
+    </div>
+
+    <div class="project-navigation">
+        <span class="nav-line"></span>
+        <span class="nav-scroll-label" role="button" tabindex="0" aria-label="Explore next project">SCROLL TO EXPLORE PROJECTS <span class="nav-arrow" aria-hidden="true">&rarr;</span></span>
+        <span class="nav-line"></span>
+    </div>
+
+</section>
+
+            <section id="contact">
+            <div class="contact-hardware hardware-arm">
+                <img src="images/arm.png" alt="">
+            </div>
+
+            <div class="contact-hardware hardware-helmet">
+                <img src="images/ironman_helmet.png" alt="">
+            </div>
+
+            <div class="contact-hardware hardware-backpack">
+                <img src="images/backpack.png" alt="">
+            </div>
+
+            <div class="contact-inner">
+
+                <div class="contact-copy">
+                    <h2>Establish Connection</h2>
+                    <p>
+                        Have an idea, project, or opportunity?
+                        Let's connect !
+                    </p>
+                </div>
+
+                <form id="contact-form">
+                    <label for="name">Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Your name"
+                    >
+
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Your email"
+                    >
+
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Your message"
+                    ></textarea>
+                    
+                    <button type="submit" id="contact-submit">
+                        TRANSMIT MESSAGE
+                    </button>
+
+                    <div id="contact-status" class="contact-status" aria-live="polite">
+
+                        <div class="status-core">
+                            <span></span>
+                        </div>
+
+                        <div class="status-content">
+                            <span class="status-label">SYSTEM STATUS</span>
+                            <strong class="status-title">READY</strong>
+                            <p class="status-message">
+                                Awaiting transmission.
+                            </p>
+                        </div>
+
+                    </div>
+                </form>
+
+            </div>
+
+        </section>
+
+    <footer>
+        <div class="footer-divider">
+            <span class="divider-line"></span>
+            <span class="divider-core"></span>
+            <span class="divider-line"></span>
+        </div>
+
+        <div class="social-links">
+            <a
+                href="https://github.com/shubh-sharma2008"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+            >
+                <img src="images/github.svg" alt="">
+            </a>
+
+            <a
+                href="https://www.linkedin.com/in/shubh-sharma-13a311423"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+            >
+                <img src="images/linkedin.svg" alt="">
+            </a>
+
+            <a
+                href="mailto:shubhsharma923282@gmail.com"
+                aria-label="Email"
+            >
+                <img src="images/github.svg" alt="" style="filter: invert(1); opacity: 0.8;">
+            </a>
+
+        </div>
+
+        <p>© 2026 Shubh Sharma</p>
+    </footer>
+
+        <div class="jarvis">
+            <button class="jarvis-button" type="button" aria-label="Open JARVIS">
+                <span class="jarvis-ring"></span>
+                <img
+                    src="images/jarvis_Logo.jpeg"
+                    alt="JARVIS"
+                >
+                <span class="jarvis-status-dot"></span>
+            </button>
+
+            <div class="jarvis-window">
+                <div class="jarvis-header">
+                    <div class="jarvis-title">
+                        <span class="jarvis-indicator"></span>
+                        <div>
+                            <h2>JARVIS</h2>
+                            <p>STARK PERSONAL ASSISTANT</p>
+                        </div>
+                    </div>
+                    <span class="jarvis-online">
+                        ONLINE
+                    </span>
+                </div>
+
+                <div class="chat-window">
+                    <div class="jarvis-message">
+                        <span class="message-label">
+                            JARVIS
+                        </span>
+                        <p>
+                            Good to see you.
+                            How may I assist you?
+                        </p>
+                    </div>
+                </div>
+
+                <div class="jarvis-quick">
+                    <button type="button"
+                        data-question="Who is Shubh?">
+                        WHO IS SHUBH?
+                    </button>
+
+                    <button type="button"
+                        data-question="What skills does Shubh have?">
+                        SKILLS
+                    </button>
+
+                    <button type="button"
+                        data-question="What projects has Shubh built?">
+                        PROJECTS
+                    </button>
+
+                    <button type="button"
+                        data-question="How can I contact Shubh?">
+                        CONTACT
+                    </button>
+
+                </div>
+
+                <form id="jarvis-form">
+                    <input type="text" id="jarvis-input" placeholder="Ask Jarvis..." autocomplete="off" >
+
+                    <button type="submit">SEND</button>
+                </form>
+
+            </div>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
